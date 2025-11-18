@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donmaynd</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="WhatsApp Image 2025-11-17 at 23.30.58.jpeg">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1><i class="fas fa-server"></i> Donmaynd</h1>
+            </div>
+            <ul>
+                <li><a href="#features">Fitur</a></li>
+                <li><a href="#pricing">Harga</a></li>
+                <li><a href="#testimonials">Testimonial</a></li>
+                <li><a href="#contact">Kontak</a></li>
+                <li><button class="btn-login">Login</button></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Hosting Cepat & Terpercaya untuk Website Anda</h2>
+            <p>Dapatkan uptime 99.9%, SSL gratis, dan dukungan 24/7. Mulai dari Rp 25.000/bulan!</p>
+            <button class="btn-cta" onclick="openModal()">Mulai Sekarang</button>
+        </div>
+        <div class="hero-image">
+            <img src="WhatsApp Image 2025-11-17 at 23.30.58.jpeg" alt="Hosting Illustration">
+        </div>
+    </section>
+
+    <section id="features" class="features fade-in">
+        <h2>Fitur Unggulan Kami</h2>
+        <div class="feature-grid">
+            <div class="feature-item">
+                <i class="fas fa-rocket fa-3x"></i>
+                <h3>Kecepatan Tinggi</h3>
+                <p>Server SSD untuk loading cepat dan performa optimal.</p>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-shield-alt fa-3x"></i>
+                <h3>Keamanan Maksimal</h3>
+                <p>SSL gratis, firewall canggih, dan backup otomatis.</p>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-headset fa-3x"></i>
+                <h3>Dukungan 24/7</h3>
+                <p>Tim ahli siap membantu kapan saja via chat atau email.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing fade-in">
+        <h2>Paket Hosting Terbaik</h2>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <h3>Basic</h3>
+                <p class="price">Rp 25.000/bulan</p>
+                <ul>
+                    <li><i class="fas fa-check"></i> 1 Website</li>
+                    <li><i class="fas fa-check"></i> 10GB Storage</li>
+                    <li><i class="fas fa-check"></i> Email Gratis</li>
+                </ul>
+                <button class="btn-select">Pilih Paket</button>
+            </div>
+            <div class="pricing-card popular">
+                <span class="badge">Populer</span>
+                <h3>Premium</h3>
+                <p class="price">Rp 50.000/bulan</p>
+                <ul>
+                    <li><i class="fas fa-check"></i> Unlimited Websites</li>
+                    <li><i class="fas fa-check"></i> 100GB Storage</li>
+                    <li><i class="fas fa-check"></i> SSL Gratis</li>
+                </ul>
+                <button class="btn-select">Pilih Paket</button>
+            </div>
+            <div class="pricing-card">
+                <h3>Business</h3>
+                <p class="price">Rp 100.000/bulan</p>
+                <ul>
+                    <li><i class="fas fa-check"></i> Unlimited Everything</li>
+                    <li><i class="fas fa-check"></i> Backup Otomatis</li>
+                    <li><i class="fas fa-check"></i> Domain Gratis</li>
+                </ul>
+                <button class="btn-select">Pilih Paket</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials fade-in">
+        <h2>Apa Kata Pengguna Kami</h2>
+        <div class="testimonial-slider">
+            <div class="testimonial-item">
+                <p>"Hosting ini sangat cepat dan dukungannya luar biasa! Website saya sekarang lebih stabil."</p>
+                <cite>- Ahmad, Pemilik Blog</cite>
+            </div>
+            <div class="testimonial-item">
+                <p>"Harga terjangkau dengan fitur lengkap. Sangat recommended untuk bisnis kecil."</p>
+                <cite>- Sari, Owner Toko Online</cite>
+            </div>
+            <div class="testimonial-item">
+                <p>"Uptime 99.9% benar-benar terbukti. Tidak pernah down sejak pindah ke sini."</p>
+                <cite>- Budi, Developer</cite>
+            </div>
+        </div>
+        <button class="btn-prev" onclick="prevSlide()">&#10094;</button>
+        <button class="btn-next" onclick="nextSlide()">&#10095;</button>
+    </section>
+
+
+    <footer id="contact">
+        <p>&copy; 2025 Donmaynd Semua hak dilindungi.</p>
+        <p>Kontak: itsferel@gmail.com | Ikuti kami di <i class="fab fa-facebook"></i> <i class="fab fa-twitter"></i></p>
+    </footer>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h3>Daftar Sekarang!</h3>
+            <p>Masukkan email Anda untuk memulai.</p>
+            <input type="email" placeholder="Email Anda">
+            <button class="btn-submit">Kirim</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
